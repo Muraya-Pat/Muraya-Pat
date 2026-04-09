@@ -1,8 +1,8 @@
 
-# Hey, I'm Patrick Muraya 👋
+# Hey 👋, I'm Patrick Muraya .
 
 Fullstack Developer · Solutions Architect · Product Designer  
-I build web and mobile applications that merge strong engineering principles with thoughtful design. Whether I'm architecting a new mobile experience with React Native or developing a robust web platform, my goal is to create technology that is highly functional, user-friendly, and visually engaging.
+I build web and mobile applications that merge strong engineering principles with thoughtful design. Whether I'm architecting a new mobile experience or developing a robust web platform, my goal is to create technology that is highly functional, user-friendly, and visually engaging.
 
 🔹 **Mobile:** Flutter, React Native  
 🔹 **Frontend:** HTML, CSS, JS, React, Angular  
@@ -10,7 +10,7 @@ I build web and mobile applications that merge strong engineering principles wit
 🔹 **Tools:** Git, Docker, Firebase, PostgreSQL, MongoDB  
 🔹 **Design:** Figma, Google Stitch  
 
-⚙️ Currently at **Infoney Solutions** (Nairobi) — Designing and building interactive educational games that transforming learning content into engaging, learner-friendly experiences
+⚙️ Currently at **Infoney Solutions** (Nairobi) : Designing and building interactive educational games that transform learning content into engaging, learner-friendly experiences
 
 📖 Beyond code: I enjoy reading, and exploring new places & cultures.
 
